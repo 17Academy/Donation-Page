@@ -19,10 +19,17 @@
     }
     h1 {
       margin-bottom: 80px;
-      font-size: 2em;
       font-weight: 500;
       text-transform: lowercase;
-      line-height: 1.6em;
+    }
+    .big-text {
+      font-size: 4em; /* twice as big */
+    }
+    .normal-text {
+      font-size: 2em;
+    }
+    .spaced {
+      margin-top: 20px;   /* extra space between lines */
     }
     .grid {
       display: grid;
@@ -65,9 +72,9 @@
 </head>
 <body>
   <h1>
-    donate money<br>
-    to<br>
-    some guy, some where
+    <div class="big-text">donate money</div>
+    <div class="normal-text spaced">to some guy,</div>
+    <div class="normal-text spaced">some where</div>
   </h1>
 
   <div class="grid">
