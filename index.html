@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>donate money to some guy, some where</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: white;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      color: #111;
+    }
+    h1 {
+      margin-bottom: 80px;
+      font-size: 2em;
+      font-weight: 500;
+      text-transform: lowercase;
+      line-height: 1.6em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 600px;
+      width: 100%;
+    }
+    .donate-button {
+      padding: 15px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 1em;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      text-transform: lowercase;
+      transition: opacity 0.3s;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+    .donate-button:hover {
+      opacity: 0.85;
+    }
+    /* Brand colors */
+    .paypal { background: #0070ba; }
+    .venmo { background: #3d95ce; }
+    .cashapp { background: #00c244; }
+    .bitcoin { background: #f7931a; }
+    .ethereum { background: #62688f; }
+    .zelle { background: #d40000; }
+    /* Icon sizing */
+    .donate-button img {
+      width: 20px;
+      height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    donate money<br>
+    to<br>
+    some guy, some where
+  </h1>
+
+  <div class="grid">
+    <!-- PayPal -->
+    <a href="https://paypal.me/SomeGuyHandle" class="donate-button paypal" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/paypal.svg" alt="paypal">
+      paypal
+    </a>
+
+    <!-- Venmo -->
+    <a href="https://venmo.com/SomeGuyHandle" class="donate-button venmo" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/venmo.svg" alt="venmo">
+      venmo
+    </a>
+
+    <!-- Cash App -->
+    <a href="https://cash.app/$SomeGuyHandle" class="donate-button cashapp" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/cashapp.svg" alt="cash app">
+      cash app
+    </a>
+
+    <!-- Bitcoin -->
+    <a href="bitcoin:1ABCxyzYourBTCaddress" class="donate-button bitcoin">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/bitcoin.svg" alt="bitcoin">
+      bitcoin
+    </a>
+
+    <!-- Ethereum -->
+    <a href="ethereum:0xYourEthereumAddress" class="donate-button ethereum">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/ethereum.svg" alt="ethereum">
+      ethereum
+    </a>
+
+    <!-- Zelle (using email as example) -->
+    <a href="mailto:youremail@example.com?subject=Zelle Donation&body=Hi, I'd like to send a donation via Zelle." class="donate-button zelle">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/zelle.svg" alt="zelle">
+      zelle
+    </a>
+  </div>
+</body>
+</html>
